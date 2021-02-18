@@ -4,3 +4,4 @@
 * https://docs.solana.com/developing/deployed-programs/developing-c
 * https://github.com/solana-labs/solana/tree/master/programs/bpf/c/src
 * https://github.com/solana-labs/solana/blob/master/sdk/bpf/c/inc/solana_sdk.h
+* https://github.com/solana-labs/example-token/blob/v1.1/src/program/src/state.rs
