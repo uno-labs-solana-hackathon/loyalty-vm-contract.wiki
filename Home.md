@@ -10,3 +10,4 @@
 * https://docs.solana.com/cluster/rpc-endpoints
 * https://docs.solana.com/developing/deployed-programs/developing-c
 * https://docs.solana.com/integrations/exchange
+* https://docs.solana.com/implemented-proposals/durable-tx-nonces
